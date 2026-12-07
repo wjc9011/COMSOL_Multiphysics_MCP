@@ -16,6 +16,7 @@ from .tools.mesh import register_mesh_tools
 from .tools.study import register_study_tools
 from .tools.results import register_results_tools
 from .tools.audit import register_audit_tools, register_boundary_info_tool
+from .tools.dossier import register_dossier_tools
 from .tools.modify import register_modify_tools, register_interpolate_tool, register_material_function_tools
 from .resources.model_resources import register_model_resources
 from .knowledge.embedded import register_knowledge_tools
@@ -42,6 +43,7 @@ def register_all_tools() -> None:
     register_study_tools(mcp)
     register_results_tools(mcp)
     register_audit_tools(mcp)
+    register_dossier_tools(mcp)
     register_modify_tools(mcp)
     register_interpolate_tool(mcp)
     register_material_function_tools(mcp)
